@@ -1,0 +1,6 @@
+{
+  "name": "Fete — Party Planner Shopping Agent",
+  "description": "Plan gatherings, scale guest quantities, stay on budget, and shop curated party supplies with a built-in catalog and local shopping agent.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
